@@ -1,0 +1,6 @@
+.apivenv/
+apivenv/
+
+*.env
+
+*.jpg
